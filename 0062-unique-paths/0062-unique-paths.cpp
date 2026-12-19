@@ -1,34 +1,22 @@
 class Solution {
 public:
-    int uniquePaths(int m, int n) { 
-        vector<int> prev(n,0);
-
-        for(int i = 0; i<m; i++){
-            vector<int> cur(n,0);
-            for(int j = 0; j<n; j++){
-                if(i == 0 && j==0){
-                    cur[j] = 1;
-                    continue;
-                }
-
-                int up = 0;
-                int left = 0;
-
-                if(i>0){
-                    up+= prev[j];
-                }
-
-                if(j>0){
-                    left+= cur[j-1];
-                }
-
-                cur[j] = up+left;
-            }
-
-            prev = cur;
-            
+    int paths(int m, int n, vector<vector<int>>& dp) {
+        if (m == 0 && n == 0){
+            return 1;
+        }
+        if (m < 0 || n < 0){
+            return 0;
         }
 
-        return prev[n-1];
+        if(dp[m][n]!=-1){
+            return dp[m][n];
+        }
+        
+        dp[m][n] = paths(m-1, n, dp) + paths(m, n-1, dp);
+        return dp[m][n];
+    }
+    int uniquePaths(int m, int n) {
+        vector<vector<int>> dp(m, vector<int>(n, -1));
+        return paths(m - 1, n - 1, dp); 
     }
 };
