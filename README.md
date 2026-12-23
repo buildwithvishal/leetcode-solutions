@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0496-next-greater-element-i](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
+| [0540-single-element-in-a-sorted-array](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0704-binary-search](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0733-flood-fill) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0540-single-element-in-a-sorted-array](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/buildwithvishal/leetcode-solutions/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/buildwithvishal/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
