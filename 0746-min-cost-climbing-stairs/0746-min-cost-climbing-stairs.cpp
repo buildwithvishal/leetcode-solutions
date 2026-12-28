@@ -1,18 +1,16 @@
 class Solution {
 public:
-    int jump(vector<int>& cost, int i, vector<int>& dp){
-        if(i<=1){
-            return cost[i];
-        }
-        if(dp[i]!= -1){
-            return dp[i];
+    int minCostClimbingStairs(vector<int>& cost) {
+        int n = cost.size();
+        vector<int> dp(n, -1);
+
+        dp[0] = cost[0];
+        dp[1] = cost[1];
+
+        for(int i = 2; i < n; i++){
+            dp[i] = cost[i] + min(dp[i-1], dp[i-2]);
         }
 
-        return dp[i] = cost[i] + min(jump(cost, i-1, dp), jump(cost, i-2, dp));
-    }
-    int minCostClimbingStairs(vector<int>& cost) {
-        int n= cost.size();
-        vector<int> dp(n, -1);
-        return min(jump(cost, n-1, dp), jump(cost, n-2, dp));
+        return min(dp[n-1], dp[n-2]);
     }
 };
